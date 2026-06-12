@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+
+
+
+<html lang="es">
+
+
+
+<head>
+
+
+
+  <meta charset="UTF-8">
+
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+  <title>Monitoreo Hidropónico</title>
+
+
+
+  <link rel="stylesheet" href="styles.css">
+
+
+
+</head>
+
+
+
+<body>
+
+
+
+  <div class="container">
+
+
+
+    <header>
+
+
+
+      <h1>🌱 Sistema de Monitoreo Hidropónico</h1>
+
+
+
+      <p>Dashboard inteligente para monitoreo de temperatura, humedad, crecimiento y nutrientes</p>
+
+
+
+      <h3>Diseñador: Jaime Sebastian Ponce Melchor</h3>
+
+
+
+    </header>
+
+
+
+    <section class="card">
+
+
+
+      <h2>Datos del usuario</h2>
+
+
+
+      <input type="text" id="userName" placeholder="Escribe tu nombre">
+
+
+
+      <select id="plantSelect">
+
+
+
+        <option value="rosa">Rosa</option>
+
+
+
+        <option value="girasol">Girasol</option>
+
+
+
+      </select>
+
+
+
+      <button onclick="startSystem()">Iniciar sistema</button>
+
+
+
+    </section>
+
+
+
+    <section class="card">
+
+
+
+      <h2>Modo de monitoreo de sensores</h2>
+
+
+
+      <button onclick="manualSensorMode()">Monitoreo manual</button>
+
+
+
+      <button onclick="automaticSensorMode()">Monitoreo automático</button>
+
+
+
+      <p id="sensorModeText">Modo actual: sin iniciar</p>
+
+
+
+    </section>
+
+
+
+    <section class="dashboard">
+
+
+
+      <div class="card sensor-card">
+
+
+
+        <h2>🌡 Temperatura</h2>
+
+
+
+        <p id="temperature">-- °C</p>
+
+
+
+        <span id="tempStatus">Esperando datos...</span>
+
+
+
+      </div>
+
+
+
+      <div class="card sensor-card">
+
+
+
+        <h2>💧 Humedad</h2>
+
+
+
+        <p id="humidity">-- %</p>
+
+
+
+        <span id="humStatus">Esperando datos...</span>
+
+
+
+      </div>
+
+
+
+    </section>
+
+
+
+    <section class="card">
+
+
+
+      <h2>Modo de crecimiento</h2>
+
+
+
+      <button onclick="manualStageMode()">Cambiar etapa manual</button>
+
+
+
+      <button onclick="automaticStageMode()">Etapas automáticas</button>
+
+
+
+      <p id="stageModeText">Modo actual: sin iniciar</p>
+
+
+
+    </section>
+
+
+
+    <section class="card plant-card">
+
+
+
+      <h2 id="welcomeText">Selecciona una planta</h2>
+
+
+
+      <img id="plantImage" src="" alt="Imagen de la planta">
+
+
+
+      <h3>Etapa de crecimiento</h3>
+
+
+
+      <p id="growthStage">--</p>
+
+
+
+      <h3>Color y tamaño</h3>
+
+
+
+      <p id="plantInfo">--</p>
+
+
+
+      <h3>Nutrientes recomendados</h3>
+
+
+
+      <p id="nutrients">--</p>
+
+
+
+      <h3>Verificación de imagen</h3>
+
+
+
+      <p id="imageCheck">Esperando datos...</p>
+
+
+
+    </section>
+
+
+
+  </div>
+
+
+
+  <script src="script.js"></script>
+
+
+
+</body>
+
+
+
+</html>
+
